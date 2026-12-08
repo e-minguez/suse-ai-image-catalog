@@ -12793,32 +12793,32 @@
     "application": "open-webui-pipelines",
     "app_logo_url": "https://apps.rancher.io/logos/open-webui-pipelines.png",
     "component": "open-webui-pipelines",
-    "image_name": "open-webui-pipelines:0.20250819.030501-8.127",
+    "image_name": "open-webui-pipelines:0.20250819.030501-8.128",
     "version": "0.20250819.030501",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:5b9c6e831ffe7a0e962c7f0585f2991b14e252d625d8db0392f25362e56af68c",
-    "last_updated": "2026-12-01 21:49",
+    "digest": "SHA256:061e0aeb7595b2f11c2f07836ef348d500a62579d7b3b9abc6d71e72d2c16a55",
+    "last_updated": "2026-12-08 21:07",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.127.aarch64.spdx.json"
+        "filename": "open-webui-pipelines-0.20250819.030501-8.128.aarch64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.127.aarch64.cdx.json"
+        "filename": "open-webui-pipelines-0.20250819.030501-8.128.aarch64.cdx.json"
       }
     ],
     "labels": {
       "org.opencontainers.image.base.digest": "sha256:845c7c3946beb6478d88182c47d9c75bd9bff57ff1794b7422ced0371e06cc9e",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.1",
-      "org.opencontainers.image.created": "2026-12-01T21:30:12.541665360Z",
+      "org.opencontainers.image.created": "2026-12-08T20:46:58.370633320Z",
       "org.opencontainers.image.description": "Pipelines bring modular, customizable workflows to any UI client supporting OpenAI API specs and much more! Easily extend functionalities, integrate unique logic, and create dynamic workflows with just a few lines of code.",
-      "org.opencontainers.image.ref.name": "0.20250819.030501-8.127",
+      "org.opencontainers.image.ref.name": "0.20250819.030501-8.128",
       "org.opencontainers.image.source": "https://sources.suse.com/Product:SUSE-AI:SLE-15-SP7/open-webui-pipelines-container/72a8c152a1f5f742ec21b2560d6dfcfd/",
       "org.opencontainers.image.title": "Open WebUI Pipelines",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/open-webui-pipelines",
@@ -12827,45 +12827,45 @@
     },
     "vulnerabilities": {
       "scan_date": "",
-      "total": 132,
-      "critical": 4,
-      "high": 51,
-      "medium": 51,
-      "low": 26,
+      "total": 16,
+      "critical": 0,
+      "high": 6,
+      "medium": 9,
+      "low": 1,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/5b9c6e831ffe7a0e962c7f0585f2991b14e252d625d8db0392f25362e56af68c"
+      "artifact_url": "https://apps.rancher.io/artifacts/061e0aeb7595b2f11c2f07836ef348d500a62579d7b3b9abc6d71e72d2c16a55"
     }
   },
   {
     "application": "open-webui-pipelines",
     "app_logo_url": "https://apps.rancher.io/logos/open-webui-pipelines.png",
     "component": "open-webui-pipelines",
-    "image_name": "open-webui-pipelines:0.20250819.030501-8.127",
+    "image_name": "open-webui-pipelines:0.20250819.030501-8.128",
     "version": "0.20250819.030501",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:bdaba2c53c30f80ef54c2661c95801c3b0eae96fd1e49c1d701cc77cb50f7da3",
-    "last_updated": "2026-12-01 21:49",
+    "digest": "SHA256:a1681aa66713d0e6c18472f10a99e2cca89c5ff5580a4796949c8375e049d9ff",
+    "last_updated": "2026-12-08 21:07",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.127.x86_64.cdx.json"
+        "format": "SPDX",
+        "filename": "open-webui-pipelines-0.20250819.030501-8.128.x86_64.spdx.json"
       },
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.127.x86_64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "open-webui-pipelines-0.20250819.030501-8.128.x86_64.cdx.json"
       }
     ],
     "labels": {
       "org.opencontainers.image.base.digest": "sha256:4e55af672dd87ebedcb9f28e6b5d61bf51be8ce4d6851f204ce3bc8442da06a4",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.1",
-      "org.opencontainers.image.created": "2026-12-01T21:29:34.679645395Z",
+      "org.opencontainers.image.created": "2026-12-08T19:47:23.148187985Z",
       "org.opencontainers.image.description": "Pipelines bring modular, customizable workflows to any UI client supporting OpenAI API specs and much more! Easily extend functionalities, integrate unique logic, and create dynamic workflows with just a few lines of code.",
-      "org.opencontainers.image.ref.name": "0.20250819.030501-8.127",
+      "org.opencontainers.image.ref.name": "0.20250819.030501-8.128",
       "org.opencontainers.image.source": "https://sources.suse.com/Product:SUSE-AI:SLE-15-SP7/open-webui-pipelines-container/72a8c152a1f5f742ec21b2560d6dfcfd/",
       "org.opencontainers.image.title": "Open WebUI Pipelines",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/open-webui-pipelines",
@@ -12874,13 +12874,13 @@
     },
     "vulnerabilities": {
       "scan_date": "",
-      "total": 132,
-      "critical": 4,
-      "high": 51,
-      "medium": 51,
-      "low": 26,
+      "total": 16,
+      "critical": 0,
+      "high": 6,
+      "medium": 9,
+      "low": 1,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/bdaba2c53c30f80ef54c2661c95801c3b0eae96fd1e49c1d701cc77cb50f7da3"
+      "artifact_url": "https://apps.rancher.io/artifacts/a1681aa66713d0e6c18472f10a99e2cca89c5ff5580a4796949c8375e049d9ff"
     }
   },
   {
@@ -14462,32 +14462,32 @@
     "application": "suse-ai-observability-extension",
     "app_logo_url": "https://apps.rancher.io/logos/suse-ai-observability-extension.png",
     "component": "suse-ai-observability-extension-setup",
-    "image_name": "suse-ai-observability-extension-setup:3.0.0-9.4",
+    "image_name": "suse-ai-observability-extension-setup:3.0.0-9.5",
     "version": "3.0.0",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:302f0cc5d0e1e6f45b1925855138a8f58c49d37b1f7d5920adb56690bf90cb91",
-    "last_updated": "2026-12-01 21:49",
+    "digest": "SHA256:9837f370fec6d38d0fcf570edc066d0d3ca8497e26f6a4fcd228a41b9c6f3911",
+    "last_updated": "2026-12-08 21:07",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "suse-ai-observability-extension-setup-3.0.0-9.4.aarch64.cdx.json"
+        "format": "SPDX",
+        "filename": "suse-ai-observability-extension-setup-3.0.0-9.5.aarch64.spdx.json"
       },
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "suse-ai-observability-extension-setup-3.0.0-9.4.aarch64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "suse-ai-observability-extension-setup-3.0.0-9.5.aarch64.cdx.json"
       }
     ],
     "labels": {
       "org.opencontainers.image.base.digest": "sha256:845c7c3946beb6478d88182c47d9c75bd9bff57ff1794b7422ced0371e06cc9e",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.1",
-      "org.opencontainers.image.created": "2026-12-01T21:30:49.662907840Z",
+      "org.opencontainers.image.created": "2026-12-08T19:38:04.306600360Z",
       "org.opencontainers.image.description": "Configures and manages AI-specific UI elements in SUSE Observability",
-      "org.opencontainers.image.ref.name": "3.0.0-9.4",
+      "org.opencontainers.image.ref.name": "3.0.0-9.5",
       "org.opencontainers.image.source": "https://sources.suse.com/Product:SUSE-AI:SLE-15-SP7/suse-ai-observability-extension-setup-container/80252805d7ccabdfbf3ccb8e1d1d012f/",
       "org.opencontainers.image.title": "SUSE AI Observability Extension Setup",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/suse-ai-observability-extension",
@@ -14496,45 +14496,45 @@
     },
     "vulnerabilities": {
       "scan_date": "",
-      "total": 2,
+      "total": 0,
       "critical": 0,
-      "high": 1,
-      "medium": 1,
+      "high": 0,
+      "medium": 0,
       "low": 0,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/302f0cc5d0e1e6f45b1925855138a8f58c49d37b1f7d5920adb56690bf90cb91"
+      "artifact_url": "https://apps.rancher.io/artifacts/9837f370fec6d38d0fcf570edc066d0d3ca8497e26f6a4fcd228a41b9c6f3911"
     }
   },
   {
     "application": "suse-ai-observability-extension",
     "app_logo_url": "https://apps.rancher.io/logos/suse-ai-observability-extension.png",
     "component": "suse-ai-observability-extension-setup",
-    "image_name": "suse-ai-observability-extension-setup:3.0.0-9.4",
+    "image_name": "suse-ai-observability-extension-setup:3.0.0-9.5",
     "version": "3.0.0",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:395394312f9640ae3bec8564c7190fc06468ca51ba91eba7feda29416500a8e8",
-    "last_updated": "2026-12-01 21:49",
+    "digest": "SHA256:f96a39f079c0ed6dc9bc7b9a01980f0f1b18b42d742394f9cb9b3e266abae9a1",
+    "last_updated": "2026-12-08 21:07",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "suse-ai-observability-extension-setup-3.0.0-9.4.x86_64.spdx.json"
+        "filename": "suse-ai-observability-extension-setup-3.0.0-9.5.x86_64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "suse-ai-observability-extension-setup-3.0.0-9.4.x86_64.cdx.json"
+        "filename": "suse-ai-observability-extension-setup-3.0.0-9.5.x86_64.cdx.json"
       }
     ],
     "labels": {
       "org.opencontainers.image.base.digest": "sha256:4e55af672dd87ebedcb9f28e6b5d61bf51be8ce4d6851f204ce3bc8442da06a4",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.1",
-      "org.opencontainers.image.created": "2026-12-01T21:29:53.277035507Z",
+      "org.opencontainers.image.created": "2026-12-08T19:04:22.738145311Z",
       "org.opencontainers.image.description": "Configures and manages AI-specific UI elements in SUSE Observability",
-      "org.opencontainers.image.ref.name": "3.0.0-9.4",
+      "org.opencontainers.image.ref.name": "3.0.0-9.5",
       "org.opencontainers.image.source": "https://sources.suse.com/Product:SUSE-AI:SLE-15-SP7/suse-ai-observability-extension-setup-container/80252805d7ccabdfbf3ccb8e1d1d012f/",
       "org.opencontainers.image.title": "SUSE AI Observability Extension Setup",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/suse-ai-observability-extension",
@@ -14543,13 +14543,13 @@
     },
     "vulnerabilities": {
       "scan_date": "",
-      "total": 2,
+      "total": 0,
       "critical": 0,
-      "high": 1,
-      "medium": 1,
+      "high": 0,
+      "medium": 0,
       "low": 0,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/395394312f9640ae3bec8564c7190fc06468ca51ba91eba7feda29416500a8e8"
+      "artifact_url": "https://apps.rancher.io/artifacts/f96a39f079c0ed6dc9bc7b9a01980f0f1b18b42d742394f9cb9b3e266abae9a1"
     }
   },
   {
@@ -15580,32 +15580,32 @@
     "application": "suse-ai-observability-extension",
     "app_logo_url": "https://apps.rancher.io/logos/suse-ai-observability-extension.png",
     "component": "suse-ai-observability-extension-runtime",
-    "image_name": "suse-ai-observability-extension-runtime:1.5.0-5.54",
+    "image_name": "suse-ai-observability-extension-runtime:1.5.0-5.55",
     "version": "1.5.0",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:d104dd448f011e629588079daa588315c4d5dd16584d644dc73964126a45d5a5",
-    "last_updated": "2026-12-01 21:49",
+    "digest": "SHA256:150079382c211b486a3be71df21aa52da0cdca8f8f4bec8ddf2d8981235a6816",
+    "last_updated": "2026-12-08 21:07",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "suse-ai-observability-extension-runtime-1.5.0-5.54.aarch64.spdx.json"
+        "filename": "suse-ai-observability-extension-runtime-1.5.0-5.55.aarch64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "suse-ai-observability-extension-runtime-1.5.0-5.54.aarch64.cdx.json"
+        "filename": "suse-ai-observability-extension-runtime-1.5.0-5.55.aarch64.cdx.json"
       }
     ],
     "labels": {
       "org.opencontainers.image.base.digest": "sha256:845c7c3946beb6478d88182c47d9c75bd9bff57ff1794b7422ced0371e06cc9e",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.1",
-      "org.opencontainers.image.created": "2026-12-01T21:30:25.065530320Z",
+      "org.opencontainers.image.created": "2026-12-08T19:28:46.376009720Z",
       "org.opencontainers.image.description": "Generates dynamic metrics for GenAI applications monitored by SUSE Observability",
-      "org.opencontainers.image.ref.name": "1.5.0-5.54",
+      "org.opencontainers.image.ref.name": "1.5.0-5.55",
       "org.opencontainers.image.source": "https://sources.suse.com/Product:SUSE-AI:SLE-15-SP7/suse-ai-observability-extension-runtime-container/0f3fc5612dcdb4057d03aed8c8dbaf57/",
       "org.opencontainers.image.title": "SUSE AI Observability Extension Runtime",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/suse-ai-observability-extension",
@@ -15620,39 +15620,39 @@
       "medium": 0,
       "low": 0,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/d104dd448f011e629588079daa588315c4d5dd16584d644dc73964126a45d5a5"
+      "artifact_url": "https://apps.rancher.io/artifacts/150079382c211b486a3be71df21aa52da0cdca8f8f4bec8ddf2d8981235a6816"
     }
   },
   {
     "application": "suse-ai-observability-extension",
     "app_logo_url": "https://apps.rancher.io/logos/suse-ai-observability-extension.png",
     "component": "suse-ai-observability-extension-runtime",
-    "image_name": "suse-ai-observability-extension-runtime:1.5.0-5.54",
+    "image_name": "suse-ai-observability-extension-runtime:1.5.0-5.55",
     "version": "1.5.0",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:3458ce6a9216147c86385248bc3664692edc2eafe4d0d1b52902e307d6fce421",
-    "last_updated": "2026-12-01 21:49",
+    "digest": "SHA256:a637fcbc9f7f81439d20f3f627aaa081e8311d51f7a844f04fb326215941d240",
+    "last_updated": "2026-12-08 21:07",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "suse-ai-observability-extension-runtime-1.5.0-5.54.x86_64.spdx.json"
+        "filename": "suse-ai-observability-extension-runtime-1.5.0-5.55.x86_64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "suse-ai-observability-extension-runtime-1.5.0-5.54.x86_64.cdx.json"
+        "filename": "suse-ai-observability-extension-runtime-1.5.0-5.55.x86_64.cdx.json"
       }
     ],
     "labels": {
       "org.opencontainers.image.base.digest": "sha256:4e55af672dd87ebedcb9f28e6b5d61bf51be8ce4d6851f204ce3bc8442da06a4",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.1",
-      "org.opencontainers.image.created": "2026-12-01T21:29:43.905236324Z",
+      "org.opencontainers.image.created": "2026-12-08T19:04:28.929845607Z",
       "org.opencontainers.image.description": "Generates dynamic metrics for GenAI applications monitored by SUSE Observability",
-      "org.opencontainers.image.ref.name": "1.5.0-5.54",
+      "org.opencontainers.image.ref.name": "1.5.0-5.55",
       "org.opencontainers.image.source": "https://sources.suse.com/Product:SUSE-AI:SLE-15-SP7/suse-ai-observability-extension-runtime-container/0f3fc5612dcdb4057d03aed8c8dbaf57/",
       "org.opencontainers.image.title": "SUSE AI Observability Extension Runtime",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/suse-ai-observability-extension",
@@ -15667,7 +15667,7 @@
       "medium": 0,
       "low": 0,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/3458ce6a9216147c86385248bc3664692edc2eafe4d0d1b52902e307d6fce421"
+      "artifact_url": "https://apps.rancher.io/artifacts/a637fcbc9f7f81439d20f3f627aaa081e8311d51f7a844f04fb326215941d240"
     }
   },
   {

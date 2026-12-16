@@ -17007,6 +17007,100 @@
     "application": "vllm",
     "app_logo_url": "https://apps.rancher.io/logos/vllm.png",
     "component": "lmcache-lmstack-router",
+    "image_name": "lmcache-lmstack-router:0.1.14-nvidia-5.4",
+    "version": "0.1.14",
+    "packaging_format": "CONTAINER",
+    "architecture": "aarch64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:5e7fe461ef9841f52eff31777fdc6b9b16ba663a20c53269737b66de5948c838",
+    "last_updated": "2026-12-16 18:04",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "lmcache-lmstack-router-0.1.14-nvidia-5.4.aarch64.spdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "lmcache-lmstack-router-0.1.14-nvidia-5.4.aarch64.cdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "vllm-stack-0-router",
+      "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-16T17:12:58.552397120Z",
+      "org.opencontainers.image.description": "The LMCache LMStack Router is a high-performance load balancer that efficiently distributes inference traffic across vLLM backend engines. It supports multi-model endpoints, flexible routing logic like round robin and session tracking, and automatic service discovery with fault tolerance via Kubernetes. Built for production observability, it also exports key instance metrics like queries per second, time to first token, and active request counts.",
+      "org.opencontainers.image.ref.name": "0.1.14-nvidia-5.4",
+      "org.opencontainers.image.title": "LMStack Router",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/vllm-stack",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "0.1.14"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 4,
+      "critical": 0,
+      "high": 0,
+      "medium": 3,
+      "low": 1,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/5e7fe461ef9841f52eff31777fdc6b9b16ba663a20c53269737b66de5948c838"
+    }
+  },
+  {
+    "application": "vllm",
+    "app_logo_url": "https://apps.rancher.io/logos/vllm.png",
+    "component": "lmcache-lmstack-router",
+    "image_name": "lmcache-lmstack-router:0.1.14-nvidia-5.4",
+    "version": "0.1.14",
+    "packaging_format": "CONTAINER",
+    "architecture": "x86_64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:457bcf14177515e24abc6918efc5bea8a012c1152080cb5d2e885197735447a9",
+    "last_updated": "2026-12-16 18:04",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "lmcache-lmstack-router-0.1.14-nvidia-5.4.x86_64.spdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "lmcache-lmstack-router-0.1.14-nvidia-5.4.x86_64.cdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "vllm-stack-0-router",
+      "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-16T17:12:59.988071578Z",
+      "org.opencontainers.image.description": "The LMCache LMStack Router is a high-performance load balancer that efficiently distributes inference traffic across vLLM backend engines. It supports multi-model endpoints, flexible routing logic like round robin and session tracking, and automatic service discovery with fault tolerance via Kubernetes. Built for production observability, it also exports key instance metrics like queries per second, time to first token, and active request counts.",
+      "org.opencontainers.image.ref.name": "0.1.14-nvidia-5.4",
+      "org.opencontainers.image.title": "LMStack Router",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/vllm-stack",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "0.1.14"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 4,
+      "critical": 0,
+      "high": 0,
+      "medium": 3,
+      "low": 1,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/457bcf14177515e24abc6918efc5bea8a012c1152080cb5d2e885197735447a9"
+    }
+  },
+  {
+    "application": "vllm",
+    "app_logo_url": "https://apps.rancher.io/logos/vllm.png",
+    "component": "lmcache-lmstack-router",
     "image_name": "lmcache-lmstack-router:0.1.13-nvidia-5.3",
     "version": "0.1.13",
     "packaging_format": "CONTAINER",

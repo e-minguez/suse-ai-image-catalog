@@ -3,33 +3,33 @@
     "application": "milvus",
     "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
     "component": "milvus",
-    "image_name": "milvus:2.6.27-19.3",
+    "image_name": "milvus:2.6.27-19.4",
     "version": "2.6.27",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:73774a489b19ee5bc45bb5928dd6d9461b5d3b7dd43a160ac6bd462c7983a23f",
-    "last_updated": "2026-12-17 22:26",
+    "digest": "SHA256:62a291904b4aefbc2c3f457bc2518d9bcff3e823f0b91f5f8d2764ff3c0418ff",
+    "last_updated": "2026-12-18 12:27",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "milvus-2.6.27-19.3.aarch64.spdx.json"
+        "filename": "milvus-2.6.27-19.4.aarch64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "milvus-2.6.27-19.3.aarch64.cdx.json"
+        "filename": "milvus-2.6.27-19.4.aarch64.cdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "milvus-2.6",
       "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-17T19:59:13.090138520Z",
+      "org.opencontainers.image.created": "2026-12-18T12:07:01.133351960Z",
       "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
-      "org.opencontainers.image.ref.name": "2.6.27-19.3",
+      "org.opencontainers.image.ref.name": "2.6.27-19.4",
       "org.opencontainers.image.title": "Milvus",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -43,40 +43,40 @@
       "medium": 26,
       "low": 6,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/73774a489b19ee5bc45bb5928dd6d9461b5d3b7dd43a160ac6bd462c7983a23f"
+      "artifact_url": "https://apps.rancher.io/artifacts/62a291904b4aefbc2c3f457bc2518d9bcff3e823f0b91f5f8d2764ff3c0418ff"
     }
   },
   {
     "application": "milvus",
     "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
     "component": "milvus",
-    "image_name": "milvus:2.6.27-nvidia-19.3",
+    "image_name": "milvus:2.6.27-nvidia-19.4",
     "version": "2.6.27",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:aaa66d5831f6fb4c572012e541943dffb1b103c30bc089d3b9fe83e12a4dabd0",
-    "last_updated": "2026-12-17 22:26",
+    "digest": "SHA256:aad49e791a40dc95828418b679e8e939516a9eed5bdcaf713a612aaccee39626",
+    "last_updated": "2026-12-18 12:27",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "milvus-2.6.27-nvidia-19.3.aarch64.spdx.json"
+        "filename": "milvus-2.6.27-nvidia-19.4.aarch64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "milvus-2.6.27-nvidia-19.3.aarch64.cdx.json"
+        "filename": "milvus-2.6.27-nvidia-19.4.aarch64.cdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "milvus-2.6-nvidia",
       "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-17T22:08:23.718333680Z",
+      "org.opencontainers.image.created": "2026-12-18T12:07:07.792750480Z",
       "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
-      "org.opencontainers.image.ref.name": "2.6.27-nvidia-19.3",
+      "org.opencontainers.image.ref.name": "2.6.27-nvidia-19.4",
       "org.opencontainers.image.title": "Milvus",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -90,40 +90,40 @@
       "medium": 26,
       "low": 6,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/aaa66d5831f6fb4c572012e541943dffb1b103c30bc089d3b9fe83e12a4dabd0"
+      "artifact_url": "https://apps.rancher.io/artifacts/aad49e791a40dc95828418b679e8e939516a9eed5bdcaf713a612aaccee39626"
     }
   },
   {
     "application": "milvus",
     "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
     "component": "milvus",
-    "image_name": "milvus:2.6.27-19.3",
+    "image_name": "milvus:2.6.27-19.4",
     "version": "2.6.27",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:639be0c8506c378996f37c0f8289f52a709189ef0ded789bbaea40c4c8524010",
-    "last_updated": "2026-12-17 22:26",
+    "digest": "SHA256:60157a46b2a1eca5b80c3b918e8812e218444af0eea7facebf85e9318523b2e7",
+    "last_updated": "2026-12-18 12:27",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "milvus-2.6.27-19.3.x86_64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "milvus-2.6.27-19.4.x86_64.cdx.json"
       },
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "milvus-2.6.27-19.3.x86_64.cdx.json"
+        "format": "SPDX",
+        "filename": "milvus-2.6.27-19.4.x86_64.spdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "milvus-2.6",
       "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-17T19:10:59.840640787Z",
+      "org.opencontainers.image.created": "2026-12-18T12:09:45.179242917Z",
       "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
-      "org.opencontainers.image.ref.name": "2.6.27-19.3",
+      "org.opencontainers.image.ref.name": "2.6.27-19.4",
       "org.opencontainers.image.title": "Milvus",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -137,40 +137,40 @@
       "medium": 26,
       "low": 6,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/639be0c8506c378996f37c0f8289f52a709189ef0ded789bbaea40c4c8524010"
+      "artifact_url": "https://apps.rancher.io/artifacts/60157a46b2a1eca5b80c3b918e8812e218444af0eea7facebf85e9318523b2e7"
     }
   },
   {
     "application": "milvus",
     "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
     "component": "milvus",
-    "image_name": "milvus:2.6.27-nvidia-19.3",
+    "image_name": "milvus:2.6.27-nvidia-19.4",
     "version": "2.6.27",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:42efda8b999c6dba8aa99080f3a208e805c3fe37570c67b30134ec45a0423242",
-    "last_updated": "2026-12-17 22:26",
+    "digest": "SHA256:e7670815bd3143201e3787268621467151fc4b2194083df14a51ce3a9896aebc",
+    "last_updated": "2026-12-18 12:27",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "milvus-2.6.27-nvidia-19.3.x86_64.spdx.json"
+        "filename": "milvus-2.6.27-nvidia-19.4.x86_64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "milvus-2.6.27-nvidia-19.3.x86_64.cdx.json"
+        "filename": "milvus-2.6.27-nvidia-19.4.x86_64.cdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "milvus-2.6-nvidia",
       "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-17T18:04:54.249424072Z",
+      "org.opencontainers.image.created": "2026-12-18T12:10:00.509397478Z",
       "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
-      "org.opencontainers.image.ref.name": "2.6.27-nvidia-19.3",
+      "org.opencontainers.image.ref.name": "2.6.27-nvidia-19.4",
       "org.opencontainers.image.title": "Milvus",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -184,7 +184,7 @@
       "medium": 26,
       "low": 6,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/42efda8b999c6dba8aa99080f3a208e805c3fe37570c67b30134ec45a0423242"
+      "artifact_url": "https://apps.rancher.io/artifacts/e7670815bd3143201e3787268621467151fc4b2194083df14a51ce3a9896aebc"
     }
   },
   {
@@ -3937,6 +3937,100 @@
       "low": 0,
       "source": "apps.rancher.io",
       "artifact_url": "https://apps.rancher.io/artifacts/dfc548e00fdb51b25d05e4736ebe74cffc8be3c711c33f567b09954aaf94d3d6"
+    }
+  },
+  {
+    "application": "mlflow",
+    "app_logo_url": "https://apps.rancher.io/logos/mlflow.png",
+    "component": "mlflow",
+    "image_name": "mlflow:3.18.2-22.4",
+    "version": "3.18.2",
+    "packaging_format": "CONTAINER",
+    "architecture": "aarch64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:297345893cd7a4be1af09bae44cc271a16d01cb9285a97d98a41567ce26906f3",
+    "last_updated": "2026-12-18 10:33",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "mlflow-3.18.2-22.4.aarch64.cdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "mlflow-3.18.2-22.4.aarch64.spdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "mlflow-3",
+      "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-18T09:41:59.919789280Z",
+      "org.opencontainers.image.description": "MLflow is an open source platform for the complete machine learning lifecycle.",
+      "org.opencontainers.image.ref.name": "3.18.2-22.4",
+      "org.opencontainers.image.title": "MLflow",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/mlflow",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "3.18.2"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 3,
+      "critical": 0,
+      "high": 1,
+      "medium": 1,
+      "low": 1,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/297345893cd7a4be1af09bae44cc271a16d01cb9285a97d98a41567ce26906f3"
+    }
+  },
+  {
+    "application": "mlflow",
+    "app_logo_url": "https://apps.rancher.io/logos/mlflow.png",
+    "component": "mlflow",
+    "image_name": "mlflow:3.18.2-22.4",
+    "version": "3.18.2",
+    "packaging_format": "CONTAINER",
+    "architecture": "x86_64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:31b072ab51c16695ac0e36432307dc351e9c7341c026e56fd1fee6961bb29580",
+    "last_updated": "2026-12-18 10:33",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "mlflow-3.18.2-22.4.x86_64.cdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "mlflow-3.18.2-22.4.x86_64.spdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "mlflow-3",
+      "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-18T09:41:40.456250301Z",
+      "org.opencontainers.image.description": "MLflow is an open source platform for the complete machine learning lifecycle.",
+      "org.opencontainers.image.ref.name": "3.18.2-22.4",
+      "org.opencontainers.image.title": "MLflow",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/mlflow",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "3.18.2"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 3,
+      "critical": 0,
+      "high": 1,
+      "medium": 1,
+      "low": 1,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/31b072ab51c16695ac0e36432307dc351e9c7341c026e56fd1fee6961bb29580"
     }
   },
   {
@@ -11708,6 +11802,38 @@
       "low": 0,
       "source": "apps.rancher.io",
       "artifact_url": "https://apps.rancher.io/artifacts/4f26aa075d0aa0a803d47ea08e9efc1da05fba8088d472d7eea91c284fb445f2"
+    }
+  },
+  {
+    "application": "open-webui",
+    "app_logo_url": "https://apps.rancher.io/logos/open-webui.png",
+    "component": "open-webui",
+    "image_name": "open-webui:19.1.0-29.1",
+    "version": "0.14.1",
+    "packaging_format": "HELM_CHART",
+    "architecture": null,
+    "os_family": null,
+    "os_version": null,
+    "digest": "SHA256:a5c0fb7b56cca7a233b92644b9f019ae623e23282a1f9739651c0d7f8db29fd2",
+    "last_updated": "2026-12-18 11:25",
+    "sboms": [],
+    "labels": {},
+    "chart_images": [
+      "dp.apps.rancher.io/containers/apache-tika:4.3.0-5.1",
+      "dp.apps.rancher.io/containers/ollama:0.40.23-nvidia-6.2",
+      "dp.apps.rancher.io/containers/open-webui:0.14.1-nvidia-7.4",
+      "dp.apps.rancher.io/containers/redis:8.10.5-5.2"
+    ],
+    "vulnerabilities": {
+      "total": 8,
+      "critical": 2,
+      "high": 5,
+      "medium": 1,
+      "low": 0,
+      "scan_date": "",
+      "source": "aggregated_appco_images",
+      "component_count": 4,
+      "artifact_url": "https://apps.rancher.io/artifacts/a5c0fb7b56cca7a233b92644b9f019ae623e23282a1f9739651c0d7f8db29fd2"
     }
   },
   {

@@ -3,33 +3,33 @@
     "application": "milvus",
     "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
     "component": "milvus",
-    "image_name": "milvus:2.6.27-19.5",
+    "image_name": "milvus:2.6.27-19.6",
     "version": "2.6.27",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:93677547b589b59f4fb096b6f3509bea2e0ac98a665aac47da5e4665dd281cbe",
-    "last_updated": "2026-12-18 19:15",
+    "digest": "SHA256:3f96d624accbbe5b0add383b61bd705cc28242de09a62c530f416d6d86b0c6e4",
+    "last_updated": "2026-12-19 19:56",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "milvus-2.6.27-19.5.aarch64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "milvus-2.6.27-19.6.aarch64.cdx.json"
       },
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "milvus-2.6.27-19.5.aarch64.cdx.json"
+        "format": "SPDX",
+        "filename": "milvus-2.6.27-19.6.aarch64.spdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "milvus-2.6",
       "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-18T18:46:23.585533960Z",
+      "org.opencontainers.image.created": "2026-12-19T17:40:05.581226840Z",
       "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
-      "org.opencontainers.image.ref.name": "2.6.27-19.5",
+      "org.opencontainers.image.ref.name": "2.6.27-19.6",
       "org.opencontainers.image.title": "Milvus",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -43,40 +43,40 @@
       "medium": 26,
       "low": 6,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/93677547b589b59f4fb096b6f3509bea2e0ac98a665aac47da5e4665dd281cbe"
+      "artifact_url": "https://apps.rancher.io/artifacts/3f96d624accbbe5b0add383b61bd705cc28242de09a62c530f416d6d86b0c6e4"
     }
   },
   {
     "application": "milvus",
     "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
     "component": "milvus",
-    "image_name": "milvus:2.6.27-nvidia-19.5",
+    "image_name": "milvus:2.6.27-nvidia-19.6",
     "version": "2.6.27",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:e3af6c9de3737b7fceb781ab3e8351b09e8ee9f1a187eb80a260f98b1a2a8e4b",
-    "last_updated": "2026-12-18 19:15",
+    "digest": "SHA256:d359ad0e54c9dd8470a71cc45b500e6b41370bd7294ce8b13f8a26a8a3408eba",
+    "last_updated": "2026-12-19 19:56",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "milvus-2.6.27-nvidia-19.5.aarch64.cdx.json"
+        "format": "SPDX",
+        "filename": "milvus-2.6.27-nvidia-19.6.aarch64.spdx.json"
       },
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "milvus-2.6.27-nvidia-19.5.aarch64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "milvus-2.6.27-nvidia-19.6.aarch64.cdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "milvus-2.6-nvidia",
       "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-18T18:56:40.121725040Z",
+      "org.opencontainers.image.created": "2026-12-19T19:41:50.951058280Z",
       "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
-      "org.opencontainers.image.ref.name": "2.6.27-nvidia-19.5",
+      "org.opencontainers.image.ref.name": "2.6.27-nvidia-19.6",
       "org.opencontainers.image.title": "Milvus",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -90,40 +90,40 @@
       "medium": 26,
       "low": 6,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/e3af6c9de3737b7fceb781ab3e8351b09e8ee9f1a187eb80a260f98b1a2a8e4b"
+      "artifact_url": "https://apps.rancher.io/artifacts/d359ad0e54c9dd8470a71cc45b500e6b41370bd7294ce8b13f8a26a8a3408eba"
     }
   },
   {
     "application": "milvus",
     "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
     "component": "milvus",
-    "image_name": "milvus:2.6.27-19.5",
+    "image_name": "milvus:2.6.27-19.6",
     "version": "2.6.27",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:b945d94b6d04a3d7e61f2f01530200cf6e7631691dd57ad4e826424ab7f69946",
-    "last_updated": "2026-12-18 19:15",
+    "digest": "SHA256:4ca936a5cfc82204d750a315e7c53c429a15622bb2b5d45b3c876113d841cbe7",
+    "last_updated": "2026-12-19 19:56",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "milvus-2.6.27-19.5.x86_64.spdx.json"
+        "filename": "milvus-2.6.27-19.6.x86_64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "milvus-2.6.27-19.5.x86_64.cdx.json"
+        "filename": "milvus-2.6.27-19.6.x86_64.cdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "milvus-2.6",
       "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-18T18:25:34.550264879Z",
+      "org.opencontainers.image.created": "2026-12-19T17:01:25.546520458Z",
       "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
-      "org.opencontainers.image.ref.name": "2.6.27-19.5",
+      "org.opencontainers.image.ref.name": "2.6.27-19.6",
       "org.opencontainers.image.title": "Milvus",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -137,40 +137,40 @@
       "medium": 26,
       "low": 6,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/b945d94b6d04a3d7e61f2f01530200cf6e7631691dd57ad4e826424ab7f69946"
+      "artifact_url": "https://apps.rancher.io/artifacts/4ca936a5cfc82204d750a315e7c53c429a15622bb2b5d45b3c876113d841cbe7"
     }
   },
   {
     "application": "milvus",
     "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
     "component": "milvus",
-    "image_name": "milvus:2.6.27-nvidia-19.5",
+    "image_name": "milvus:2.6.27-nvidia-19.6",
     "version": "2.6.27",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:2af5549aa39cb4a97c01b22dd4104efd0283dc41898dd63496960c6a2d30b428",
-    "last_updated": "2026-12-18 19:15",
+    "digest": "SHA256:05c4e3f2313f8ce1d2e117f62258eeac15a648ae172e93644d0df73b1e825b08",
+    "last_updated": "2026-12-19 19:56",
     "sboms": [
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "milvus-2.6.27-nvidia-19.5.x86_64.cdx.json"
+        "filename": "milvus-2.6.27-nvidia-19.6.x86_64.cdx.json"
       },
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "milvus-2.6.27-nvidia-19.5.x86_64.spdx.json"
+        "filename": "milvus-2.6.27-nvidia-19.6.x86_64.spdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "milvus-2.6-nvidia",
       "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-18T17:15:43.527280533Z",
+      "org.opencontainers.image.created": "2026-12-19T16:06:18.124052668Z",
       "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
-      "org.opencontainers.image.ref.name": "2.6.27-nvidia-19.5",
+      "org.opencontainers.image.ref.name": "2.6.27-nvidia-19.6",
       "org.opencontainers.image.title": "Milvus",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -184,7 +184,7 @@
       "medium": 26,
       "low": 6,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/2af5549aa39cb4a97c01b22dd4104efd0283dc41898dd63496960c6a2d30b428"
+      "artifact_url": "https://apps.rancher.io/artifacts/05c4e3f2313f8ce1d2e117f62258eeac15a648ae172e93644d0df73b1e825b08"
     }
   },
   {

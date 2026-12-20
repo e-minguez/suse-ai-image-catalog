@@ -3,6 +3,194 @@
     "application": "milvus",
     "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
     "component": "milvus",
+    "image_name": "milvus:2.6.28-19.7",
+    "version": "2.6.28",
+    "packaging_format": "CONTAINER",
+    "architecture": "aarch64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:10828986f967f7d834dd52ff8d40586101abbd2be79423b1e43716aee5fb62e6",
+    "last_updated": "2026-12-20 13:34",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "milvus-2.6.28-19.7.aarch64.spdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "milvus-2.6.28-19.7.aarch64.cdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "milvus-2.6",
+      "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-20T10:38:28.802276480Z",
+      "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
+      "org.opencontainers.image.ref.name": "2.6.28-19.7",
+      "org.opencontainers.image.title": "Milvus",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "2.6.28"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 52,
+      "critical": 0,
+      "high": 19,
+      "medium": 26,
+      "low": 6,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/10828986f967f7d834dd52ff8d40586101abbd2be79423b1e43716aee5fb62e6"
+    }
+  },
+  {
+    "application": "milvus",
+    "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
+    "component": "milvus",
+    "image_name": "milvus:2.6.28-nvidia-19.7",
+    "version": "2.6.28",
+    "packaging_format": "CONTAINER",
+    "architecture": "aarch64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:4027db547f4aaf8343cbb991cacdd748b862b2d374f402b6cced28fdcfc74196",
+    "last_updated": "2026-12-20 13:34",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "milvus-2.6.28-nvidia-19.7.aarch64.spdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "milvus-2.6.28-nvidia-19.7.aarch64.cdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "milvus-2.6-nvidia",
+      "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-20T13:19:57.366362040Z",
+      "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
+      "org.opencontainers.image.ref.name": "2.6.28-nvidia-19.7",
+      "org.opencontainers.image.title": "Milvus",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "2.6.28"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 52,
+      "critical": 0,
+      "high": 19,
+      "medium": 26,
+      "low": 6,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/4027db547f4aaf8343cbb991cacdd748b862b2d374f402b6cced28fdcfc74196"
+    }
+  },
+  {
+    "application": "milvus",
+    "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
+    "component": "milvus",
+    "image_name": "milvus:2.6.28-19.7",
+    "version": "2.6.28",
+    "packaging_format": "CONTAINER",
+    "architecture": "x86_64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:d19d52d6e7052ec78ed5fc671ca93a89da52c340433ddc70a362b3fcd1304635",
+    "last_updated": "2026-12-20 13:34",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "milvus-2.6.28-19.7.x86_64.cdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "milvus-2.6.28-19.7.x86_64.spdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "milvus-2.6",
+      "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-20T09:31:44.593010019Z",
+      "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
+      "org.opencontainers.image.ref.name": "2.6.28-19.7",
+      "org.opencontainers.image.title": "Milvus",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "2.6.28"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 52,
+      "critical": 0,
+      "high": 19,
+      "medium": 26,
+      "low": 6,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/d19d52d6e7052ec78ed5fc671ca93a89da52c340433ddc70a362b3fcd1304635"
+    }
+  },
+  {
+    "application": "milvus",
+    "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
+    "component": "milvus",
+    "image_name": "milvus:2.6.28-nvidia-19.7",
+    "version": "2.6.28",
+    "packaging_format": "CONTAINER",
+    "architecture": "x86_64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:c8861ae3c3bc83a39313b087a0a66ae174ccc718ef060d29794bee79bbc9ea4a",
+    "last_updated": "2026-12-20 13:34",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "milvus-2.6.28-nvidia-19.7.x86_64.cdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "milvus-2.6.28-nvidia-19.7.x86_64.spdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "milvus-2.6-nvidia",
+      "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-20T10:46:34.552287909Z",
+      "org.opencontainers.image.description": "Milvus is a high-performance vector database built for scale. It is used by AI applications to organize and search through large amount of unstructured data, such as text, images, and multi-modal information.",
+      "org.opencontainers.image.ref.name": "2.6.28-nvidia-19.7",
+      "org.opencontainers.image.title": "Milvus",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "2.6.28"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 52,
+      "critical": 0,
+      "high": 19,
+      "medium": 26,
+      "low": 6,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/c8861ae3c3bc83a39313b087a0a66ae174ccc718ef060d29794bee79bbc9ea4a"
+    }
+  },
+  {
+    "application": "milvus",
+    "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
+    "component": "milvus",
     "image_name": "milvus:2.6.27-19.6",
     "version": "2.6.27",
     "packaging_format": "CONTAINER",
@@ -8174,6 +8362,100 @@
       "low": 6,
       "source": "apps.rancher.io",
       "artifact_url": "https://apps.rancher.io/artifacts/b2549192a08b3e50c3c760ad79c4542b84f14fc0a42c40bcc6f73d653aa98808"
+    }
+  },
+  {
+    "application": "ollama",
+    "app_logo_url": "https://apps.rancher.io/logos/ollama.png",
+    "component": "ollama",
+    "image_name": "ollama:0.40.25-nvidia-6.5",
+    "version": "0.40.25",
+    "packaging_format": "CONTAINER",
+    "architecture": "aarch64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:5a91160c122d0aec01d32ce868c66215c410e2e77d3feee57489670050f894d3",
+    "last_updated": "2026-12-20 11:36",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "ollama-0.40.25-nvidia-6.5.aarch64.spdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "ollama-0.40.25-nvidia-6.5.aarch64.cdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "ollama-0",
+      "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-20T11:28:46.214699520Z",
+      "org.opencontainers.image.description": "Ollama is an open-source platform for running and managing large language models (LLMs) locally, providing a CLI and REST API for model inference, deployment, and integration into AI-powered applications.",
+      "org.opencontainers.image.ref.name": "0.40.25-nvidia-6.5",
+      "org.opencontainers.image.title": "Ollama",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/ollama",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "0.40.25"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/5a91160c122d0aec01d32ce868c66215c410e2e77d3feee57489670050f894d3"
+    }
+  },
+  {
+    "application": "ollama",
+    "app_logo_url": "https://apps.rancher.io/logos/ollama.png",
+    "component": "ollama",
+    "image_name": "ollama:0.40.25-nvidia-6.5",
+    "version": "0.40.25",
+    "packaging_format": "CONTAINER",
+    "architecture": "x86_64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:d9d0c37d3ac8cd287951e603ec962600b34fcdfff9c0295e1945f93492a98899",
+    "last_updated": "2026-12-20 11:36",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "ollama-0.40.25-nvidia-6.5.x86_64.cdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "ollama-0.40.25-nvidia-6.5.x86_64.spdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "ollama-0",
+      "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-20T10:08:21.263707479Z",
+      "org.opencontainers.image.description": "Ollama is an open-source platform for running and managing large language models (LLMs) locally, providing a CLI and REST API for model inference, deployment, and integration into AI-powered applications.",
+      "org.opencontainers.image.ref.name": "0.40.25-nvidia-6.5",
+      "org.opencontainers.image.title": "Ollama",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/ollama",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "0.40.25"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/d9d0c37d3ac8cd287951e603ec962600b34fcdfff9c0295e1945f93492a98899"
     }
   },
   {

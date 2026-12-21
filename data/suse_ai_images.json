@@ -12046,6 +12046,100 @@
     "application": "open-webui",
     "app_logo_url": "https://apps.rancher.io/logos/open-webui.png",
     "component": "open-webui",
+    "image_name": "open-webui:0.14.2-nvidia-7.7",
+    "version": "0.14.2",
+    "packaging_format": "CONTAINER",
+    "architecture": "aarch64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:1c0610bd68baf7c05e919ad4f672cdf261e7ea18bfe88d0e83f0aa40ddd139f6",
+    "last_updated": "2026-12-20 23:32",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "open-webui-0.14.2-nvidia-7.7.aarch64.cdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "open-webui-0.14.2-nvidia-7.7.aarch64.spdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "open-webui-0",
+      "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-20T22:58:15.300822720Z",
+      "org.opencontainers.image.description": "OpenWebUI is a web interface for interacting with LLMs. It offers prompt management, conversation history, multi-model support, RAG integration, role-based access control, and an extensible plugin system for customizing workflows.",
+      "org.opencontainers.image.ref.name": "0.14.2-nvidia-7.7",
+      "org.opencontainers.image.title": "Open WebUI",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/open-webui",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "0.14.2"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 6,
+      "critical": 2,
+      "high": 3,
+      "medium": 1,
+      "low": 0,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/1c0610bd68baf7c05e919ad4f672cdf261e7ea18bfe88d0e83f0aa40ddd139f6"
+    }
+  },
+  {
+    "application": "open-webui",
+    "app_logo_url": "https://apps.rancher.io/logos/open-webui.png",
+    "component": "open-webui",
+    "image_name": "open-webui:0.14.2-nvidia-7.7",
+    "version": "0.14.2",
+    "packaging_format": "CONTAINER",
+    "architecture": "x86_64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:4ab5ade84cbd0c01e7654a546a6c18592b2927a27c02719e8b3aed12f09cadf5",
+    "last_updated": "2026-12-20 23:32",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "open-webui-0.14.2-nvidia-7.7.x86_64.spdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "open-webui-0.14.2-nvidia-7.7.x86_64.cdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "open-webui-0",
+      "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-20T22:58:25.097102550Z",
+      "org.opencontainers.image.description": "OpenWebUI is a web interface for interacting with LLMs. It offers prompt management, conversation history, multi-model support, RAG integration, role-based access control, and an extensible plugin system for customizing workflows.",
+      "org.opencontainers.image.ref.name": "0.14.2-nvidia-7.7",
+      "org.opencontainers.image.title": "Open WebUI",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/open-webui",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "0.14.2"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 6,
+      "critical": 2,
+      "high": 3,
+      "medium": 1,
+      "low": 0,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/4ab5ade84cbd0c01e7654a546a6c18592b2927a27c02719e8b3aed12f09cadf5"
+    }
+  },
+  {
+    "application": "open-webui",
+    "app_logo_url": "https://apps.rancher.io/logos/open-webui.png",
+    "component": "open-webui",
     "image_name": "open-webui:0.14.1-nvidia-7.6",
     "version": "0.14.1",
     "packaging_format": "CONTAINER",
@@ -14291,6 +14385,100 @@
     "sboms": [],
     "labels": {},
     "chart_images": []
+  },
+  {
+    "application": "pytorch",
+    "app_logo_url": "https://apps.rancher.io/logos/pytorch.png",
+    "component": "pytorch",
+    "image_name": "pytorch:2.16.0-nvidia-9.4",
+    "version": "2.16.0",
+    "packaging_format": "CONTAINER",
+    "architecture": "aarch64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:27467aaf986110b3e3e233e0ed1c4cd68bee925303d6c176f311431deb5466e0",
+    "last_updated": "2026-12-20 23:32",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "pytorch-2.16.0-nvidia-9.4.aarch64.cdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "pytorch-2.16.0-nvidia-9.4.aarch64.spdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "pytorch-2",
+      "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-20T23:00:40.728942520Z",
+      "org.opencontainers.image.description": "PyTorch is a machine learning library based on the Torch library, used for applications such as computer vision and natural language processing.",
+      "org.opencontainers.image.ref.name": "2.16.0-nvidia-9.4",
+      "org.opencontainers.image.title": "PyTorch",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/pytorch",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "2.16.0"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/27467aaf986110b3e3e233e0ed1c4cd68bee925303d6c176f311431deb5466e0"
+    }
+  },
+  {
+    "application": "pytorch",
+    "app_logo_url": "https://apps.rancher.io/logos/pytorch.png",
+    "component": "pytorch",
+    "image_name": "pytorch:2.16.0-nvidia-9.4",
+    "version": "2.16.0",
+    "packaging_format": "CONTAINER",
+    "architecture": "x86_64",
+    "os_family": "SLE",
+    "os_version": "15.7",
+    "digest": "SHA256:4a85a35f6d82a39918cc6031e38c60cd3768702e17687d07d31974dc25dd68fa",
+    "last_updated": "2026-12-20 23:32",
+    "sboms": [
+      {
+        "type": "SBOM",
+        "format": "SPDX",
+        "filename": "pytorch-2.16.0-nvidia-9.4.x86_64.spdx.json"
+      },
+      {
+        "type": "SBOM",
+        "format": "CYCLONEDX",
+        "filename": "pytorch-2.16.0-nvidia-9.4.x86_64.cdx.json"
+      }
+    ],
+    "labels": {
+      "com.suse.apps.main-package": "pytorch-2",
+      "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
+      "org.opencontainers.image.created": "2026-12-20T23:01:12.635724367Z",
+      "org.opencontainers.image.description": "PyTorch is a machine learning library based on the Torch library, used for applications such as computer vision and natural language processing.",
+      "org.opencontainers.image.ref.name": "2.16.0-nvidia-9.4",
+      "org.opencontainers.image.title": "PyTorch",
+      "org.opencontainers.image.url": "https://apps.rancher.io/applications/pytorch",
+      "org.opencontainers.image.vendor": "SUSE LLC",
+      "org.opencontainers.image.version": "2.16.0"
+    },
+    "vulnerabilities": {
+      "scan_date": "",
+      "total": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "source": "apps.rancher.io",
+      "artifact_url": "https://apps.rancher.io/artifacts/4a85a35f6d82a39918cc6031e38c60cd3768702e17687d07d31974dc25dd68fa"
+    }
   },
   {
     "application": "pytorch",

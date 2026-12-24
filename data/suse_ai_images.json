@@ -4037,38 +4037,27 @@
     "application": "milvus",
     "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
     "component": "heaptrack",
-    "image_name": "heaptrack:1.3.0-18.1",
+    "image_name": "heaptrack:1.3.0-19.1",
     "version": "1.3.0",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:77106f1feccb414470c77fd726c870a0a1904c3ff4725b2758d4d9c80d2969ce",
-    "last_updated": "2026-12-16 06:07",
+    "digest": "SHA256:a8b8cecba3551f459ff0c4332001b689bc9a1ef6008c44b9856eb45671d63b9d",
+    "last_updated": "2026-12-23 23:26",
     "sboms": [
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "heaptrack-1.3.0-18.1.aarch64.cdx.json"
+        "filename": "heaptrack-1.3.0-19.1.aarch64.cdx.json"
       },
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "heaptrack-1.3.0-18.1.aarch64.spdx.json"
+        "filename": "heaptrack-1.3.0-19.1.aarch64.spdx.json"
       }
     ],
-    "labels": {
-      "com.suse.apps.main-package": "heaptrack-1",
-      "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
-      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-15T21:20:34.660464840Z",
-      "org.opencontainers.image.description": "Heaptrack traces all memory allocations and annotates these events with stack traces.",
-      "org.opencontainers.image.ref.name": "1.3.0-18.1",
-      "org.opencontainers.image.title": "Heaptrack",
-      "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
-      "org.opencontainers.image.vendor": "SUSE LLC",
-      "org.opencontainers.image.version": "1.3.0"
-    },
+    "labels": {},
     "vulnerabilities": {
       "scan_date": "",
       "total": 0,
@@ -4077,45 +4066,34 @@
       "medium": 0,
       "low": 0,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/77106f1feccb414470c77fd726c870a0a1904c3ff4725b2758d4d9c80d2969ce"
+      "artifact_url": "https://apps.rancher.io/artifacts/a8b8cecba3551f459ff0c4332001b689bc9a1ef6008c44b9856eb45671d63b9d"
     }
   },
   {
     "application": "milvus",
     "app_logo_url": "https://apps.rancher.io/logos/milvus.png",
     "component": "heaptrack",
-    "image_name": "heaptrack:1.3.0-18.1",
+    "image_name": "heaptrack:1.3.0-19.1",
     "version": "1.3.0",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:dfc548e00fdb51b25d05e4736ebe74cffc8be3c711c33f567b09954aaf94d3d6",
-    "last_updated": "2026-12-16 06:07",
+    "digest": "SHA256:5e933505e9cbe775a6327974cab1c2c983694a3fa7ce67b32cad234c872c39d6",
+    "last_updated": "2026-12-23 23:26",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "heaptrack-1.3.0-18.1.x86_64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "heaptrack-1.3.0-19.1.x86_64.cdx.json"
       },
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "heaptrack-1.3.0-18.1.x86_64.cdx.json"
+        "format": "SPDX",
+        "filename": "heaptrack-1.3.0-19.1.x86_64.spdx.json"
       }
     ],
-    "labels": {
-      "com.suse.apps.main-package": "heaptrack-1",
-      "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
-      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-15T21:18:37.672129225Z",
-      "org.opencontainers.image.description": "Heaptrack traces all memory allocations and annotates these events with stack traces.",
-      "org.opencontainers.image.ref.name": "1.3.0-18.1",
-      "org.opencontainers.image.title": "Heaptrack",
-      "org.opencontainers.image.url": "https://apps.rancher.io/applications/milvus",
-      "org.opencontainers.image.vendor": "SUSE LLC",
-      "org.opencontainers.image.version": "1.3.0"
-    },
+    "labels": {},
     "vulnerabilities": {
       "scan_date": "",
       "total": 0,
@@ -4124,101 +4102,79 @@
       "medium": 0,
       "low": 0,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/dfc548e00fdb51b25d05e4736ebe74cffc8be3c711c33f567b09954aaf94d3d6"
+      "artifact_url": "https://apps.rancher.io/artifacts/5e933505e9cbe775a6327974cab1c2c983694a3fa7ce67b32cad234c872c39d6"
     }
   },
   {
     "application": "mlflow",
     "app_logo_url": "https://apps.rancher.io/logos/mlflow.png",
     "component": "mlflow",
-    "image_name": "mlflow:3.19.0-22.11",
+    "image_name": "mlflow:3.19.0-23.1",
     "version": "3.19.0",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:f039c8ca18409fb61f31493182ef21578961ccd496dcd681c2269da0da122094",
-    "last_updated": "2026-12-23 14:59",
+    "digest": "SHA256:2aa27cedcad02908ff5acaaf6211e5e21e35ebcc8c83e0e93a6268124071dd69",
+    "last_updated": "2026-12-23 23:30",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "mlflow-3.19.0-22.11.aarch64.spdx.json"
+        "filename": "mlflow-3.19.0-23.1.aarch64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "mlflow-3.19.0-22.11.aarch64.cdx.json"
+        "filename": "mlflow-3.19.0-23.1.aarch64.cdx.json"
       }
     ],
-    "labels": {
-      "com.suse.apps.main-package": "mlflow-3",
-      "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
-      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-23T13:31:58.268949640Z",
-      "org.opencontainers.image.description": "MLflow is an open source platform for the complete machine learning lifecycle.",
-      "org.opencontainers.image.ref.name": "3.19.0-22.11",
-      "org.opencontainers.image.title": "MLflow",
-      "org.opencontainers.image.url": "https://apps.rancher.io/applications/mlflow",
-      "org.opencontainers.image.vendor": "SUSE LLC",
-      "org.opencontainers.image.version": "3.19.0"
-    },
+    "labels": {},
     "vulnerabilities": {
       "scan_date": "",
-      "total": 5,
+      "total": 0,
       "critical": 0,
-      "high": 1,
-      "medium": 2,
-      "low": 2,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/f039c8ca18409fb61f31493182ef21578961ccd496dcd681c2269da0da122094"
+      "artifact_url": "https://apps.rancher.io/artifacts/2aa27cedcad02908ff5acaaf6211e5e21e35ebcc8c83e0e93a6268124071dd69"
     }
   },
   {
     "application": "mlflow",
     "app_logo_url": "https://apps.rancher.io/logos/mlflow.png",
     "component": "mlflow",
-    "image_name": "mlflow:3.19.0-22.11",
+    "image_name": "mlflow:3.19.0-23.1",
     "version": "3.19.0",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:b520c7a351de1021df099b28a3168c3eba5020c46a177cba8603443ba8c0199e",
-    "last_updated": "2026-12-23 14:59",
+    "digest": "SHA256:a22e74c4d22e7fcef59830db89fb4cdd8e623c0185bb464dd0e677ff5f1ea03e",
+    "last_updated": "2026-12-23 23:30",
     "sboms": [
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "mlflow-3.19.0-22.11.x86_64.cdx.json"
+        "filename": "mlflow-3.19.0-23.1.x86_64.cdx.json"
       },
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "mlflow-3.19.0-22.11.x86_64.spdx.json"
+        "filename": "mlflow-3.19.0-23.1.x86_64.spdx.json"
       }
     ],
-    "labels": {
-      "com.suse.apps.main-package": "mlflow-3",
-      "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
-      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-23T12:02:12.884438778Z",
-      "org.opencontainers.image.description": "MLflow is an open source platform for the complete machine learning lifecycle.",
-      "org.opencontainers.image.ref.name": "3.19.0-22.11",
-      "org.opencontainers.image.title": "MLflow",
-      "org.opencontainers.image.url": "https://apps.rancher.io/applications/mlflow",
-      "org.opencontainers.image.vendor": "SUSE LLC",
-      "org.opencontainers.image.version": "3.19.0"
-    },
+    "labels": {},
     "vulnerabilities": {
       "scan_date": "",
-      "total": 5,
+      "total": 0,
       "critical": 0,
-      "high": 1,
-      "medium": 2,
-      "low": 2,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/b520c7a351de1021df099b28a3168c3eba5020c46a177cba8603443ba8c0199e"
+      "artifact_url": "https://apps.rancher.io/artifacts/a22e74c4d22e7fcef59830db89fb4cdd8e623c0185bb464dd0e677ff5f1ea03e"
     }
   },
   {
@@ -7495,80 +7451,69 @@
     "application": "mlflow",
     "app_logo_url": "https://apps.rancher.io/logos/mlflow.png",
     "component": "mlflow",
-    "image_name": "mlflow:2.22.4-25.8",
+    "image_name": "mlflow:2.22.4-26.1",
     "version": "2.22.4",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:dff9a130c35e6ea4ac71e070ff40a1bbc5a2f64fadfda662ad45519175840b48",
-    "last_updated": "2026-12-23 14:59",
+    "digest": "SHA256:49d2cb99ab54a4c47c8d73c77355116d02be63a147a42bdc6ca4dcf14c4003c6",
+    "last_updated": "2026-12-23 23:30",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "mlflow-2.22.4-25.8.aarch64.spdx.json"
+        "filename": "mlflow-2.22.4-26.1.aarch64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "mlflow-2.22.4-25.8.aarch64.cdx.json"
+        "filename": "mlflow-2.22.4-26.1.aarch64.cdx.json"
       }
     ],
-    "labels": {
-      "com.suse.apps.main-package": "mlflow-2",
-      "org.opencontainers.image.base.digest": "sha256:f837a3eb694ca72ef9f20a677245ce5e3d608eecd44e69b39707de83f90692ae",
-      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-23T13:31:35.166649960Z",
-      "org.opencontainers.image.description": "MLflow is an open source platform for the complete machine learning lifecycle.",
-      "org.opencontainers.image.ref.name": "2.22.4-25.8",
-      "org.opencontainers.image.title": "MLflow",
-      "org.opencontainers.image.url": "https://apps.rancher.io/applications/mlflow",
-      "org.opencontainers.image.vendor": "SUSE LLC",
-      "org.opencontainers.image.version": "2.22.4"
-    },
+    "labels": {},
     "vulnerabilities": {
       "scan_date": "",
-      "total": 129,
-      "critical": 14,
-      "high": 75,
-      "medium": 38,
-      "low": 2,
+      "total": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/dff9a130c35e6ea4ac71e070ff40a1bbc5a2f64fadfda662ad45519175840b48"
+      "artifact_url": "https://apps.rancher.io/artifacts/49d2cb99ab54a4c47c8d73c77355116d02be63a147a42bdc6ca4dcf14c4003c6"
     }
   },
   {
     "application": "mlflow",
     "app_logo_url": "https://apps.rancher.io/logos/mlflow.png",
     "component": "mlflow",
-    "image_name": "mlflow:2.22.4-25.8",
+    "image_name": "mlflow:2.22.4-26.1",
     "version": "2.22.4",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:10561ec398ef29c5a653b9d1699b361c9e68d81de58f9699b86e3344dca0d7cd",
-    "last_updated": "2026-12-23 14:59",
+    "digest": "SHA256:402489139256b3b5fc1c395693596ed555ee3239dea6885a55c2dd1d843716bc",
+    "last_updated": "2026-12-23 23:30",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "mlflow-2.22.4-25.8.x86_64.cdx.json"
+        "format": "SPDX",
+        "filename": "mlflow-2.22.4-26.1.x86_64.spdx.json"
       },
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "mlflow-2.22.4-25.8.x86_64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "mlflow-2.22.4-26.1.x86_64.cdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "mlflow-2",
-      "org.opencontainers.image.base.digest": "sha256:3440041c5c5536a60b42a02e44a02e0f2a4672afa34d4c1c1b26b02ac6e63aa1",
-      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.7",
-      "org.opencontainers.image.created": "2026-12-23T12:01:57.738016040Z",
+      "org.opencontainers.image.base.digest": "sha256:44e02052c149541b040c3f9fc0a184476a7d98334d029656426f249dddb618a2",
+      "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
+      "org.opencontainers.image.created": "2026-12-23T17:03:42.200829189Z",
       "org.opencontainers.image.description": "MLflow is an open source platform for the complete machine learning lifecycle.",
-      "org.opencontainers.image.ref.name": "2.22.4-25.8",
+      "org.opencontainers.image.ref.name": "2.22.4-26.1",
       "org.opencontainers.image.title": "MLflow",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/mlflow",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -7582,7 +7527,7 @@
       "medium": 38,
       "low": 2,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/10561ec398ef29c5a653b9d1699b361c9e68d81de58f9699b86e3344dca0d7cd"
+      "artifact_url": "https://apps.rancher.io/artifacts/402489139256b3b5fc1c395693596ed555ee3239dea6885a55c2dd1d843716bc"
     }
   },
   {
@@ -14393,32 +14338,32 @@
     "application": "open-webui-pipelines",
     "app_logo_url": "https://apps.rancher.io/logos/open-webui-pipelines.png",
     "component": "open-webui-pipelines",
-    "image_name": "open-webui-pipelines:0.20250819.030501-8.142",
+    "image_name": "open-webui-pipelines:0.20250819.030501-8.143",
     "version": "0.20250819.030501",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:94b1a154a508b4c7058293deeaf921f1e6b1538843061f3298ed2fcea9dce887",
-    "last_updated": "2026-12-22 21:14",
+    "digest": "SHA256:b6c5f72762b48391c02a42ce903b32bde8b5199e50b06864e7dba6b89725d6c0",
+    "last_updated": "2026-12-23 19:12",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.142.aarch64.spdx.json"
+        "filename": "open-webui-pipelines-0.20250819.030501-8.143.aarch64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.142.aarch64.cdx.json"
+        "filename": "open-webui-pipelines-0.20250819.030501-8.143.aarch64.cdx.json"
       }
     ],
     "labels": {
       "org.opencontainers.image.base.digest": "sha256:88a7e397e8711c248f2927c3dc7316aa366f3bf209301dfd92e95069659376d8",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-22T20:53:31.021799880Z",
+      "org.opencontainers.image.created": "2026-12-23T18:41:20.400534200Z",
       "org.opencontainers.image.description": "Pipelines bring modular, customizable workflows to any UI client supporting OpenAI API specs and much more! Easily extend functionalities, integrate unique logic, and create dynamic workflows with just a few lines of code.",
-      "org.opencontainers.image.ref.name": "0.20250819.030501-8.142",
+      "org.opencontainers.image.ref.name": "0.20250819.030501-8.143",
       "org.opencontainers.image.source": "https://sources.suse.com/Product:SUSE-AI:SLE-15-SP7/open-webui-pipelines-container/72a8c152a1f5f742ec21b2560d6dfcfd/",
       "org.opencontainers.image.title": "Open WebUI Pipelines",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/open-webui-pipelines",
@@ -14433,39 +14378,39 @@
       "medium": 9,
       "low": 1,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/94b1a154a508b4c7058293deeaf921f1e6b1538843061f3298ed2fcea9dce887"
+      "artifact_url": "https://apps.rancher.io/artifacts/b6c5f72762b48391c02a42ce903b32bde8b5199e50b06864e7dba6b89725d6c0"
     }
   },
   {
     "application": "open-webui-pipelines",
     "app_logo_url": "https://apps.rancher.io/logos/open-webui-pipelines.png",
     "component": "open-webui-pipelines",
-    "image_name": "open-webui-pipelines:0.20250819.030501-8.142",
+    "image_name": "open-webui-pipelines:0.20250819.030501-8.143",
     "version": "0.20250819.030501",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:cb8553927ea8920ffef2a7c4adae720e28ea748d3391c86a1822c0742b587125",
-    "last_updated": "2026-12-22 21:14",
+    "digest": "SHA256:902be33662537f41dea13d8327abc4b3d022c007a4a79c8e4315cbaf27ae9e4f",
+    "last_updated": "2026-12-23 19:12",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.142.x86_64.cdx.json"
+        "format": "SPDX",
+        "filename": "open-webui-pipelines-0.20250819.030501-8.143.x86_64.spdx.json"
       },
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.142.x86_64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "open-webui-pipelines-0.20250819.030501-8.143.x86_64.cdx.json"
       }
     ],
     "labels": {
       "org.opencontainers.image.base.digest": "sha256:44e02052c149541b040c3f9fc0a184476a7d98334d029656426f249dddb618a2",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-22T18:41:50.226533511Z",
+      "org.opencontainers.image.created": "2026-12-23T18:59:05.323238683Z",
       "org.opencontainers.image.description": "Pipelines bring modular, customizable workflows to any UI client supporting OpenAI API specs and much more! Easily extend functionalities, integrate unique logic, and create dynamic workflows with just a few lines of code.",
-      "org.opencontainers.image.ref.name": "0.20250819.030501-8.142",
+      "org.opencontainers.image.ref.name": "0.20250819.030501-8.143",
       "org.opencontainers.image.source": "https://sources.suse.com/Product:SUSE-AI:SLE-15-SP7/open-webui-pipelines-container/72a8c152a1f5f742ec21b2560d6dfcfd/",
       "org.opencontainers.image.title": "Open WebUI Pipelines",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/open-webui-pipelines",
@@ -14480,7 +14425,7 @@
       "medium": 9,
       "low": 1,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/cb8553927ea8920ffef2a7c4adae720e28ea748d3391c86a1822c0742b587125"
+      "artifact_url": "https://apps.rancher.io/artifacts/902be33662537f41dea13d8327abc4b3d022c007a4a79c8e4315cbaf27ae9e4f"
     }
   },
   {

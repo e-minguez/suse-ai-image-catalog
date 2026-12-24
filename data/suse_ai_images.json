@@ -12136,33 +12136,33 @@
     "application": "open-webui",
     "app_logo_url": "https://apps.rancher.io/logos/open-webui.png",
     "component": "open-webui",
-    "image_name": "open-webui:0.14.3-nvidia-8.2",
+    "image_name": "open-webui:0.14.3-nvidia-8.3",
     "version": "0.14.3",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:d225d8440b7b9561bee589c7b1874c78462f887d2781b73c4b2fd8f8bbd10168",
-    "last_updated": "2026-12-23 11:45",
+    "digest": "SHA256:0cdb066b6d076234b18d8e94b7e9bf7752e115bf31e382642ab427beebfa2d25",
+    "last_updated": "2026-12-24 15:48",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "open-webui-0.14.3-nvidia-8.2.aarch64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "open-webui-0.14.3-nvidia-8.3.aarch64.cdx.json"
       },
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "open-webui-0.14.3-nvidia-8.2.aarch64.cdx.json"
+        "format": "SPDX",
+        "filename": "open-webui-0.14.3-nvidia-8.3.aarch64.spdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "open-webui-0",
       "org.opencontainers.image.base.digest": "sha256:88a7e397e8711c248f2927c3dc7316aa366f3bf209301dfd92e95069659376d8",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-23T10:23:41.026525120Z",
+      "org.opencontainers.image.created": "2026-12-24T13:36:16.172742000Z",
       "org.opencontainers.image.description": "OpenWebUI is a web interface for interacting with LLMs. It offers prompt management, conversation history, multi-model support, RAG integration, role-based access control, and an extensible plugin system for customizing workflows.",
-      "org.opencontainers.image.ref.name": "0.14.3-nvidia-8.2",
+      "org.opencontainers.image.ref.name": "0.14.3-nvidia-8.3",
       "org.opencontainers.image.title": "Open WebUI",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/open-webui",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -12176,40 +12176,40 @@
       "medium": 3,
       "low": 0,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/d225d8440b7b9561bee589c7b1874c78462f887d2781b73c4b2fd8f8bbd10168"
+      "artifact_url": "https://apps.rancher.io/artifacts/0cdb066b6d076234b18d8e94b7e9bf7752e115bf31e382642ab427beebfa2d25"
     }
   },
   {
     "application": "open-webui",
     "app_logo_url": "https://apps.rancher.io/logos/open-webui.png",
     "component": "open-webui",
-    "image_name": "open-webui:0.14.3-nvidia-8.2",
+    "image_name": "open-webui:0.14.3-nvidia-8.3",
     "version": "0.14.3",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:dfc08c26be073958ce5974b722dedc27adf2d7e116d3f7aa1960c7eee77ed387",
-    "last_updated": "2026-12-23 11:45",
+    "digest": "SHA256:ea3169ffc8240f59ec6f42678cb3255005aad08999415c6c31fd730ecaac4661",
+    "last_updated": "2026-12-24 15:48",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "open-webui-0.14.3-nvidia-8.2.x86_64.spdx.json"
+        "filename": "open-webui-0.14.3-nvidia-8.3.x86_64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "open-webui-0.14.3-nvidia-8.2.x86_64.cdx.json"
+        "filename": "open-webui-0.14.3-nvidia-8.3.x86_64.cdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "open-webui-0",
       "org.opencontainers.image.base.digest": "sha256:44e02052c149541b040c3f9fc0a184476a7d98334d029656426f249dddb618a2",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-23T10:27:30.292115025Z",
+      "org.opencontainers.image.created": "2026-12-24T14:24:30.481589696Z",
       "org.opencontainers.image.description": "OpenWebUI is a web interface for interacting with LLMs. It offers prompt management, conversation history, multi-model support, RAG integration, role-based access control, and an extensible plugin system for customizing workflows.",
-      "org.opencontainers.image.ref.name": "0.14.3-nvidia-8.2",
+      "org.opencontainers.image.ref.name": "0.14.3-nvidia-8.3",
       "org.opencontainers.image.title": "Open WebUI",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/open-webui",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -12223,7 +12223,7 @@
       "medium": 3,
       "low": 0,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/dfc08c26be073958ce5974b722dedc27adf2d7e116d3f7aa1960c7eee77ed387"
+      "artifact_url": "https://apps.rancher.io/artifacts/ea3169ffc8240f59ec6f42678cb3255005aad08999415c6c31fd730ecaac4661"
     }
   },
   {
@@ -14338,32 +14338,32 @@
     "application": "open-webui-pipelines",
     "app_logo_url": "https://apps.rancher.io/logos/open-webui-pipelines.png",
     "component": "open-webui-pipelines",
-    "image_name": "open-webui-pipelines:0.20250819.030501-8.143",
+    "image_name": "open-webui-pipelines:0.20250819.030501-8.144",
     "version": "0.20250819.030501",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:b6c5f72762b48391c02a42ce903b32bde8b5199e50b06864e7dba6b89725d6c0",
-    "last_updated": "2026-12-23 19:12",
+    "digest": "SHA256:7686983ae15bc90de91d41e139c9699cbdd9e2e7bf8b843a8384e24f9f33b436",
+    "last_updated": "2026-12-24 11:41",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.143.aarch64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "open-webui-pipelines-0.20250819.030501-8.144.aarch64.cdx.json"
       },
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.143.aarch64.cdx.json"
+        "format": "SPDX",
+        "filename": "open-webui-pipelines-0.20250819.030501-8.144.aarch64.spdx.json"
       }
     ],
     "labels": {
       "org.opencontainers.image.base.digest": "sha256:88a7e397e8711c248f2927c3dc7316aa366f3bf209301dfd92e95069659376d8",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-23T18:41:20.400534200Z",
+      "org.opencontainers.image.created": "2026-12-24T11:14:51.247747840Z",
       "org.opencontainers.image.description": "Pipelines bring modular, customizable workflows to any UI client supporting OpenAI API specs and much more! Easily extend functionalities, integrate unique logic, and create dynamic workflows with just a few lines of code.",
-      "org.opencontainers.image.ref.name": "0.20250819.030501-8.143",
+      "org.opencontainers.image.ref.name": "0.20250819.030501-8.144",
       "org.opencontainers.image.source": "https://sources.suse.com/Product:SUSE-AI:SLE-15-SP7/open-webui-pipelines-container/72a8c152a1f5f742ec21b2560d6dfcfd/",
       "org.opencontainers.image.title": "Open WebUI Pipelines",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/open-webui-pipelines",
@@ -14378,39 +14378,39 @@
       "medium": 9,
       "low": 1,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/b6c5f72762b48391c02a42ce903b32bde8b5199e50b06864e7dba6b89725d6c0"
+      "artifact_url": "https://apps.rancher.io/artifacts/7686983ae15bc90de91d41e139c9699cbdd9e2e7bf8b843a8384e24f9f33b436"
     }
   },
   {
     "application": "open-webui-pipelines",
     "app_logo_url": "https://apps.rancher.io/logos/open-webui-pipelines.png",
     "component": "open-webui-pipelines",
-    "image_name": "open-webui-pipelines:0.20250819.030501-8.143",
+    "image_name": "open-webui-pipelines:0.20250819.030501-8.144",
     "version": "0.20250819.030501",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:902be33662537f41dea13d8327abc4b3d022c007a4a79c8e4315cbaf27ae9e4f",
-    "last_updated": "2026-12-23 19:12",
+    "digest": "SHA256:15e174533610cd590e035bf296da3d35ab0373ec789d960537f4b7fe7d16c4a5",
+    "last_updated": "2026-12-24 11:41",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.143.x86_64.spdx.json"
+        "filename": "open-webui-pipelines-0.20250819.030501-8.144.x86_64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "open-webui-pipelines-0.20250819.030501-8.143.x86_64.cdx.json"
+        "filename": "open-webui-pipelines-0.20250819.030501-8.144.x86_64.cdx.json"
       }
     ],
     "labels": {
       "org.opencontainers.image.base.digest": "sha256:44e02052c149541b040c3f9fc0a184476a7d98334d029656426f249dddb618a2",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-23T18:59:05.323238683Z",
+      "org.opencontainers.image.created": "2026-12-24T11:31:28.963595863Z",
       "org.opencontainers.image.description": "Pipelines bring modular, customizable workflows to any UI client supporting OpenAI API specs and much more! Easily extend functionalities, integrate unique logic, and create dynamic workflows with just a few lines of code.",
-      "org.opencontainers.image.ref.name": "0.20250819.030501-8.143",
+      "org.opencontainers.image.ref.name": "0.20250819.030501-8.144",
       "org.opencontainers.image.source": "https://sources.suse.com/Product:SUSE-AI:SLE-15-SP7/open-webui-pipelines-container/72a8c152a1f5f742ec21b2560d6dfcfd/",
       "org.opencontainers.image.title": "Open WebUI Pipelines",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/open-webui-pipelines",
@@ -14425,7 +14425,7 @@
       "medium": 9,
       "low": 1,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/902be33662537f41dea13d8327abc4b3d022c007a4a79c8e4315cbaf27ae9e4f"
+      "artifact_url": "https://apps.rancher.io/artifacts/15e174533610cd590e035bf296da3d35ab0373ec789d960537f4b7fe7d16c4a5"
     }
   },
   {
@@ -18115,33 +18115,33 @@
     "application": "vllm",
     "app_logo_url": "https://apps.rancher.io/logos/vllm.png",
     "component": "lmcache-lmstack-router",
-    "image_name": "lmcache-lmstack-router:0.1.14-nvidia-6.2",
+    "image_name": "lmcache-lmstack-router:0.1.14-nvidia-6.3",
     "version": "0.1.14",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:eb85466d60edcd2607f259a8683cf5149e1b8730be3f478810ec1d75c5a988ba",
-    "last_updated": "2026-12-23 11:45",
+    "digest": "SHA256:a879b52f87cb3b278758243d19bacf391bd192f1395238e7d5518ea2b1e862d5",
+    "last_updated": "2026-12-24 15:48",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "lmcache-lmstack-router-0.1.14-nvidia-6.2.aarch64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "lmcache-lmstack-router-0.1.14-nvidia-6.3.aarch64.cdx.json"
       },
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "lmcache-lmstack-router-0.1.14-nvidia-6.2.aarch64.cdx.json"
+        "format": "SPDX",
+        "filename": "lmcache-lmstack-router-0.1.14-nvidia-6.3.aarch64.spdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "vllm-stack-0-router",
       "org.opencontainers.image.base.digest": "sha256:88a7e397e8711c248f2927c3dc7316aa366f3bf209301dfd92e95069659376d8",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-23T10:26:27.281646320Z",
+      "org.opencontainers.image.created": "2026-12-24T13:35:19.020345960Z",
       "org.opencontainers.image.description": "The LMCache LMStack Router is a high-performance load balancer that efficiently distributes inference traffic across vLLM backend engines. It supports multi-model endpoints, flexible routing logic like round robin and session tracking, and automatic service discovery with fault tolerance via Kubernetes. Built for production observability, it also exports key instance metrics like queries per second, time to first token, and active request counts.",
-      "org.opencontainers.image.ref.name": "0.1.14-nvidia-6.2",
+      "org.opencontainers.image.ref.name": "0.1.14-nvidia-6.3",
       "org.opencontainers.image.title": "LMStack Router",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/vllm-stack",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -18155,40 +18155,40 @@
       "medium": 4,
       "low": 1,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/eb85466d60edcd2607f259a8683cf5149e1b8730be3f478810ec1d75c5a988ba"
+      "artifact_url": "https://apps.rancher.io/artifacts/a879b52f87cb3b278758243d19bacf391bd192f1395238e7d5518ea2b1e862d5"
     }
   },
   {
     "application": "vllm",
     "app_logo_url": "https://apps.rancher.io/logos/vllm.png",
     "component": "lmcache-lmstack-router",
-    "image_name": "lmcache-lmstack-router:0.1.14-nvidia-6.2",
+    "image_name": "lmcache-lmstack-router:0.1.14-nvidia-6.3",
     "version": "0.1.14",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:81620acda4ea5089a1fa90b5b99822809f26216a69542d34d5982e841ac2804c",
-    "last_updated": "2026-12-23 11:45",
+    "digest": "SHA256:2f8585a9b188f83b95296d3678c0e10235076b5dbdbed22a168d8eab27693ee4",
+    "last_updated": "2026-12-24 15:48",
     "sboms": [
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "lmcache-lmstack-router-0.1.14-nvidia-6.2.x86_64.cdx.json"
+        "filename": "lmcache-lmstack-router-0.1.14-nvidia-6.3.x86_64.cdx.json"
       },
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "lmcache-lmstack-router-0.1.14-nvidia-6.2.x86_64.spdx.json"
+        "filename": "lmcache-lmstack-router-0.1.14-nvidia-6.3.x86_64.spdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "vllm-stack-0-router",
       "org.opencontainers.image.base.digest": "sha256:44e02052c149541b040c3f9fc0a184476a7d98334d029656426f249dddb618a2",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-23T10:30:35.572965727Z",
+      "org.opencontainers.image.created": "2026-12-24T14:24:29.121249724Z",
       "org.opencontainers.image.description": "The LMCache LMStack Router is a high-performance load balancer that efficiently distributes inference traffic across vLLM backend engines. It supports multi-model endpoints, flexible routing logic like round robin and session tracking, and automatic service discovery with fault tolerance via Kubernetes. Built for production observability, it also exports key instance metrics like queries per second, time to first token, and active request counts.",
-      "org.opencontainers.image.ref.name": "0.1.14-nvidia-6.2",
+      "org.opencontainers.image.ref.name": "0.1.14-nvidia-6.3",
       "org.opencontainers.image.title": "LMStack Router",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/vllm-stack",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -18202,7 +18202,7 @@
       "medium": 4,
       "low": 1,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/81620acda4ea5089a1fa90b5b99822809f26216a69542d34d5982e841ac2804c"
+      "artifact_url": "https://apps.rancher.io/artifacts/2f8585a9b188f83b95296d3678c0e10235076b5dbdbed22a168d8eab27693ee4"
     }
   },
   {
@@ -18491,33 +18491,33 @@
     "application": "vllm",
     "app_logo_url": "https://apps.rancher.io/logos/vllm.png",
     "component": "lmcache-vllm-openai",
-    "image_name": "lmcache-vllm-openai:0.5.7-nvidia-6.2",
+    "image_name": "lmcache-vllm-openai:0.5.7-nvidia-6.3",
     "version": "0.5.7",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:6310a6708fba19a3b92ebc823af4d316fbf6bc67bf712abe95eccf5d2b3a8c84",
-    "last_updated": "2026-12-23 11:45",
+    "digest": "SHA256:2fa129960409dcfabbb8ceaa0cc4d6574fa7b4e9167ffc3d26a0f659cb146c41",
+    "last_updated": "2026-12-24 15:48",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "lmcache-vllm-openai-0.5.7-nvidia-6.2.aarch64.spdx.json"
+        "filename": "lmcache-vllm-openai-0.5.7-nvidia-6.3.aarch64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "lmcache-vllm-openai-0.5.7-nvidia-6.2.aarch64.cdx.json"
+        "filename": "lmcache-vllm-openai-0.5.7-nvidia-6.3.aarch64.cdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "lmcache-0-vllm-openai",
       "org.opencontainers.image.base.digest": "sha256:88a7e397e8711c248f2927c3dc7316aa366f3bf209301dfd92e95069659376d8",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-23T10:23:25.124437640Z",
+      "org.opencontainers.image.created": "2026-12-24T13:35:19.711626480Z",
       "org.opencontainers.image.description": "vLLM is a high-throughput and memory-efficient inference and serving engine for Large Language Models (LLMs). The vLLM OpenAI compatible server provides an HTTP server that implements several of OpenAI's APIs, such as the Completions API, Chat Completions API, and more. Combined with LMCache, a modular KV cache layer for LLM inference, it allows for workloads where long prompts, conversation history, and retrieved content to be reused across requests.",
-      "org.opencontainers.image.ref.name": "0.5.7-nvidia-6.2",
+      "org.opencontainers.image.ref.name": "0.5.7-nvidia-6.3",
       "org.opencontainers.image.title": "LMCache vLLM OpenAI",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/vllm-stack",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -18531,40 +18531,40 @@
       "medium": 17,
       "low": 26,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/6310a6708fba19a3b92ebc823af4d316fbf6bc67bf712abe95eccf5d2b3a8c84"
+      "artifact_url": "https://apps.rancher.io/artifacts/2fa129960409dcfabbb8ceaa0cc4d6574fa7b4e9167ffc3d26a0f659cb146c41"
     }
   },
   {
     "application": "vllm",
     "app_logo_url": "https://apps.rancher.io/logos/vllm.png",
     "component": "lmcache-vllm-openai",
-    "image_name": "lmcache-vllm-openai:0.5.7-nvidia-6.2",
+    "image_name": "lmcache-vllm-openai:0.5.7-nvidia-6.3",
     "version": "0.5.7",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:5805f0fc5d4877cd4b15c460a55f09e0f0d8e8643aca513237b969eb2fee88f0",
-    "last_updated": "2026-12-23 11:45",
+    "digest": "SHA256:a8c9382d1296a5cabe696697ce85ed3a0e4906aba8a70ffbe63cf596533ddc94",
+    "last_updated": "2026-12-24 15:48",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "lmcache-vllm-openai-0.5.7-nvidia-6.2.x86_64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "lmcache-vllm-openai-0.5.7-nvidia-6.3.x86_64.cdx.json"
       },
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "lmcache-vllm-openai-0.5.7-nvidia-6.2.x86_64.cdx.json"
+        "format": "SPDX",
+        "filename": "lmcache-vllm-openai-0.5.7-nvidia-6.3.x86_64.spdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "lmcache-0-vllm-openai",
       "org.opencontainers.image.base.digest": "sha256:44e02052c149541b040c3f9fc0a184476a7d98334d029656426f249dddb618a2",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-23T10:27:24.366701139Z",
+      "org.opencontainers.image.created": "2026-12-24T14:24:33.580617766Z",
       "org.opencontainers.image.description": "vLLM is a high-throughput and memory-efficient inference and serving engine for Large Language Models (LLMs). The vLLM OpenAI compatible server provides an HTTP server that implements several of OpenAI's APIs, such as the Completions API, Chat Completions API, and more. Combined with LMCache, a modular KV cache layer for LLM inference, it allows for workloads where long prompts, conversation history, and retrieved content to be reused across requests.",
-      "org.opencontainers.image.ref.name": "0.5.7-nvidia-6.2",
+      "org.opencontainers.image.ref.name": "0.5.7-nvidia-6.3",
       "org.opencontainers.image.title": "LMCache vLLM OpenAI",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/vllm-stack",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -18578,7 +18578,7 @@
       "medium": 17,
       "low": 26,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/5805f0fc5d4877cd4b15c460a55f09e0f0d8e8643aca513237b969eb2fee88f0"
+      "artifact_url": "https://apps.rancher.io/artifacts/a8c9382d1296a5cabe696697ce85ed3a0e4906aba8a70ffbe63cf596533ddc94"
     }
   },
   {
@@ -18951,33 +18951,33 @@
     "application": "vllm",
     "app_logo_url": "https://apps.rancher.io/logos/vllm.png",
     "component": "vllm-openai",
-    "image_name": "vllm-openai:0.35.0-nvidia-6.2",
+    "image_name": "vllm-openai:0.35.0-nvidia-6.3",
     "version": "0.35.0",
     "packaging_format": "CONTAINER",
     "architecture": "aarch64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:487bef5b1db8deed1104911a1b26c05abd1427b0e1c0b46a002aaa593a4dc30e",
-    "last_updated": "2026-12-23 11:45",
+    "digest": "SHA256:672219a9b1e39fdf87ed07c6fe02c1f5cdba9eda60bab9c8a8b2ce04758ebafb",
+    "last_updated": "2026-12-24 15:48",
     "sboms": [
       {
         "type": "SBOM",
         "format": "SPDX",
-        "filename": "vllm-openai-0.35.0-nvidia-6.2.aarch64.spdx.json"
+        "filename": "vllm-openai-0.35.0-nvidia-6.3.aarch64.spdx.json"
       },
       {
         "type": "SBOM",
         "format": "CYCLONEDX",
-        "filename": "vllm-openai-0.35.0-nvidia-6.2.aarch64.cdx.json"
+        "filename": "vllm-openai-0.35.0-nvidia-6.3.aarch64.cdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "vllm-0-openai",
       "org.opencontainers.image.base.digest": "sha256:88a7e397e8711c248f2927c3dc7316aa366f3bf209301dfd92e95069659376d8",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-23T10:23:34.013081120Z",
+      "org.opencontainers.image.created": "2026-12-24T13:49:57.266531880Z",
       "org.opencontainers.image.description": "vLLM is a high-throughput and memory-efficient inference and serving engine for Large Language Models (LLMs). The vLLM OpenAI compatible server provides an HTTP server that implements several of OpenAI's APIs, such as the Completions API, Chat Completions API, and more.",
-      "org.opencontainers.image.ref.name": "0.35.0-nvidia-6.2",
+      "org.opencontainers.image.ref.name": "0.35.0-nvidia-6.3",
       "org.opencontainers.image.title": "vLLM OpenAI",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/vllm-openai",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -18991,40 +18991,40 @@
       "medium": 3,
       "low": 1,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/487bef5b1db8deed1104911a1b26c05abd1427b0e1c0b46a002aaa593a4dc30e"
+      "artifact_url": "https://apps.rancher.io/artifacts/672219a9b1e39fdf87ed07c6fe02c1f5cdba9eda60bab9c8a8b2ce04758ebafb"
     }
   },
   {
     "application": "vllm",
     "app_logo_url": "https://apps.rancher.io/logos/vllm.png",
     "component": "vllm-openai",
-    "image_name": "vllm-openai:0.35.0-nvidia-6.2",
+    "image_name": "vllm-openai:0.35.0-nvidia-6.3",
     "version": "0.35.0",
     "packaging_format": "CONTAINER",
     "architecture": "x86_64",
     "os_family": "SLE",
     "os_version": "15.7",
-    "digest": "SHA256:f6ec61c5b5cfc9cafb4f4053656e3e54ed8361a848ffaeff20a0e149bded8834",
-    "last_updated": "2026-12-23 11:45",
+    "digest": "SHA256:2ef447f80a0e25f156df453601d29b074aead947c92a3ff7a9bd894865b099bd",
+    "last_updated": "2026-12-24 15:48",
     "sboms": [
       {
         "type": "SBOM",
-        "format": "SPDX",
-        "filename": "vllm-openai-0.35.0-nvidia-6.2.x86_64.spdx.json"
+        "format": "CYCLONEDX",
+        "filename": "vllm-openai-0.35.0-nvidia-6.3.x86_64.cdx.json"
       },
       {
         "type": "SBOM",
-        "format": "CYCLONEDX",
-        "filename": "vllm-openai-0.35.0-nvidia-6.2.x86_64.cdx.json"
+        "format": "SPDX",
+        "filename": "vllm-openai-0.35.0-nvidia-6.3.x86_64.spdx.json"
       }
     ],
     "labels": {
       "com.suse.apps.main-package": "vllm-0-openai",
       "org.opencontainers.image.base.digest": "sha256:44e02052c149541b040c3f9fc0a184476a7d98334d029656426f249dddb618a2",
       "org.opencontainers.image.base.name": "registry.suse.com/bci/bci-micro:15.7-63.13",
-      "org.opencontainers.image.created": "2026-12-23T10:27:16.317321101Z",
+      "org.opencontainers.image.created": "2026-12-24T14:24:28.021503939Z",
       "org.opencontainers.image.description": "vLLM is a high-throughput and memory-efficient inference and serving engine for Large Language Models (LLMs). The vLLM OpenAI compatible server provides an HTTP server that implements several of OpenAI's APIs, such as the Completions API, Chat Completions API, and more.",
-      "org.opencontainers.image.ref.name": "0.35.0-nvidia-6.2",
+      "org.opencontainers.image.ref.name": "0.35.0-nvidia-6.3",
       "org.opencontainers.image.title": "vLLM OpenAI",
       "org.opencontainers.image.url": "https://apps.rancher.io/applications/vllm-openai",
       "org.opencontainers.image.vendor": "SUSE LLC",
@@ -19038,7 +19038,7 @@
       "medium": 3,
       "low": 1,
       "source": "apps.rancher.io",
-      "artifact_url": "https://apps.rancher.io/artifacts/f6ec61c5b5cfc9cafb4f4053656e3e54ed8361a848ffaeff20a0e149bded8834"
+      "artifact_url": "https://apps.rancher.io/artifacts/2ef447f80a0e25f156df453601d29b074aead947c92a3ff7a9bd894865b099bd"
     }
   },
   {
